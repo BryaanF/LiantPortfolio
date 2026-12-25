@@ -8,14 +8,14 @@ export const greeting = {
   stats: {
     display: true,
     items: [
-      {value: "3+", label: {en: "Active Systems", id: "Sistem Aktif"}},
-      {value: "3+", label: {en: "Years Experience", id: "Tahun Pengalaman"}},
-      {value: "5+", label: {en: "Projects Delivered", id: "Proyek Selesai"}}
+      { value: "3+", label: { en: "Active Systems", id: "Sistem Aktif" } },
+      { value: "3+", label: { en: "Years Experience", id: "Tahun Pengalaman" } },
+      { value: "5+", label: { en: "Projects Delivered", id: "Proyek Selesai" } }
     ]
   },
   subTitle: {
-    en: "Helping organizations and businesses build reliable web systems. I focus on delivering scalable solutions that solve actual operational problems, not just writing code.",
-    id: "Membantu organisasi dan bisnis membangun sistem web yang andal. Saya fokus memberikan solusi skalabel yang menyelesaikan masalah operasional nyata, bukan sekadar menulis kode."
+    en: "Helping organizations and businesses build reliable web systems. I focus on delivering scalable solutions that solve actual operational problems, not just building software.",
+    id: "Membantu organisasi dan bisnis membangun sistem web yang andal. Saya fokus memberikan solusi skalabel yang menyelesaikan masalah operasional nyata, bukan sekadar membangun perangkat lunak."
   },
   resumeLink: "/resume.pdf",
   displayGreeting: true

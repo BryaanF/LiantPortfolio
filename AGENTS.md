@@ -4,22 +4,22 @@ Project index, onboarding guide & working rules. **Tool-agnostic**: follows the 
 
 ## TL;DR
 
-- **Project:** A single-page bilingual (EN/ID) portfolio + service pricing site for Brilliant Fikri (Liant), full-stack web developer. Static, no backend.
+- **Project:** A single-page bilingual (EN/ID) portfolio + service pricing site for Brilliant Fikri (Liant), software & product engineer. Static, no backend.
 - **Stack:** React 18 · Vite 7 · Tailwind CSS (standard) · Framer Motion · Lottie · FontAwesome (tree-shaken).
 - **Live:** https://brilliantfikri.com — deployed from `main` via GitHub Actions to the `gh-pages` branch.
 - **You edit data, not components.** All content lives in `src/data/*.js`.
 
 ## Commands
 
-| Command            | Purpose                                        |
-| ------------------ | ---------------------------------------------- |
-| `npm run dev`      | Dev server on http://localhost:3000            |
-| `npm test`         | Run Vitest suite once (12 tests)               |
-| `npm run lint`     | ESLint check                                   |
-| `npm run build`    | Production build → `build/`                    |
-| `npm run preview`  | Preview the production build                   |
-| `npm run format`   | Prettier format (repo-wide)                    |
-| `npm run deploy`   | Manual gh-pages deploy (CI covers this)        |
+| Command           | Purpose                                 |
+| ----------------- | --------------------------------------- |
+| `npm run dev`     | Dev server on http://localhost:3000     |
+| `npm test`        | Run Vitest suite once (12 tests)        |
+| `npm run lint`    | ESLint check                            |
+| `npm run build`   | Production build → `build/`             |
+| `npm run preview` | Preview the production build            |
+| `npm run format`  | Prettier format (repo-wide)             |
+| `npm run deploy`  | Manual gh-pages deploy (CI covers this) |
 
 **Quality gate (mandatory before every commit):** `npm run lint && npm test && npm run build` — all three must pass. Fix failures, never bypass them.
 

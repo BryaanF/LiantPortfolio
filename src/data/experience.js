@@ -12,8 +12,8 @@ export const workExperiences = {
     id: "Pengalaman Bekerja Profesional"
   },
   subtitle: {
-    en: "Professional track record in software development and IT infrastructure.",
-    id: "Rekam jejak profesional dalam pengembangan software dan infrastruktur TI."
+    en: "Professional track record in software engineering and IT related fields",
+    id: "Rekam jejak profesional dalam rekayasa perangkat lunak dan bidang IT terkait"
   },
   experience: [
     {
@@ -22,8 +22,8 @@ export const workExperiences = {
       companylogo: summaeduLogo,
       date: "June 2025 – Present",
       desc: {
-        en: "Lead end-to-end application development for school management systems covering HR, finance, grading, and automated report cards. Also provides cross-functional IT support including server maintenance, printer repairs, and lab PC upkeep.",
-        id: "Memimpin pengembangan aplikasi end-to-end untuk sistem manajemen sekolah mencakup kebutuhan SDM, keuangan, penilaian, dan pencetakan rapor otomatis. Juga memberikan dukungan TI lintas fungsi termasuk perawatan server, perbaikan printer, dan pemeliharaan PC laboratorium."
+        en: "Developing application  for school management systems covering HR, finance, grading, and automated report cards. Also provides cross-functional IT support including development & operation (DevOps), hardware repairs, and lab PC upkeep.",
+        id: "Mengembangkan aplikasi end-to-end untuk sistem manajemen sekolah mencakup kebutuhan SDM, keuangan, penilaian, dan pencetakan rapor otomatis. Juga memberikan dukungan TI lintas fungsi termasuk pengembangan & operasi (DevOps), perbaikan perangkat keras, dan pemeliharaan PC laboratorium."
       },
       descBullets: [
         {
@@ -35,8 +35,8 @@ export const workExperiences = {
           id: "Mengembangkan berbagai laporan analitis untuk mendukung pengambilan keputusan operasional sekolah."
         },
         {
-          en: "Provided IT infrastructure support including server maintenance, printer repair, and PC lab management.",
-          id: "Memberikan dukungan infrastruktur TI termasuk perawatan server, perbaikan printer, dan manajemen lab PC."
+          en: "Provided IT support including development and operations, hardware repairs, and PC lab management.",
+          id: "Memberikan dukungan dukungan TI termasuk pengembangan dan operasi, perbaikan perangkat keras, dan manajemen lab PC."
         }
       ]
     },

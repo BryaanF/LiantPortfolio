@@ -1,6 +1,6 @@
 # Liant Portfolio
 
-Personal portfolio & CV site of Brilliant Fikri (Liant) — full-stack web developer.
+Personal portfolio & CV site of Brilliant Fikri (Liant) — Software and Product Engineer.
 Built with React + Vite, bilingual (EN/ID), deployed to GitHub Pages via CI/CD.
 
 > **New to this repo?** Start with [`AGENTS.md`](./AGENTS.md) — the full project map (structure, commands, content workflow, gotchas). It follows the open agents.md convention, so any AI-assisted tooling can read it directly.
@@ -30,18 +30,18 @@ npm run dev        # start dev server on http://localhost:3000
 
 ## Scripts
 
-| Script                   | Description                                  |
-| ------------------------ | -------------------------------------------- |
-| `npm run dev`            | Start Vite dev server                        |
-| `npm run build`          | Production build to `build/`                 |
-| `npm run preview`        | Preview the production build                 |
-| `npm run lint`           | ESLint check                                 |
-| `npm run lint:fix`       | Auto-fix lint issues                         |
-| `npm run format`         | Prettier format entire repo                  |
-| `npm run format:check`   | Verify formatting                            |
-| `npm test`               | Run tests once (Vitest)                      |
-| `npm run test:watch`     | Run tests in watch mode                      |
-| `npm run deploy`         | Manual deploy to `gh-pages` (CI alternative) |
+| Script                 | Description                                  |
+| ---------------------- | -------------------------------------------- |
+| `npm run dev`          | Start Vite dev server                        |
+| `npm run build`        | Production build to `build/`                 |
+| `npm run preview`      | Preview the production build                 |
+| `npm run lint`         | ESLint check                                 |
+| `npm run lint:fix`     | Auto-fix lint issues                         |
+| `npm run format`       | Prettier format entire repo                  |
+| `npm run format:check` | Verify formatting                            |
+| `npm test`             | Run tests once (Vitest)                      |
+| `npm run test:watch`   | Run tests in watch mode                      |
+| `npm run deploy`       | Manual deploy to `gh-pages` (CI alternative) |
 
 ## Project Structure
 

@@ -44,14 +44,14 @@ export const bigProjects = {
       image: hrisDashboard,
       projectName: "HRIS - PT. Indo Global Impex",
       projectDesc: {
-        en: "Designed to modernize HR operations. This centralized Human Resources Information System manages employee data, attendance, and payroll automation. It significantly reduced manual administrative workload and minimized data discrepancies.",
-        id: "Dirancang untuk memodernisasi operasi HR. Sistem Informasi Sumber Daya Manusia terpusat ini mengelola data karyawan, kehadiran, dan otomatisasi penggajian. Secara signifikan mengurangi beban administrasi manual dan meminimalkan ketidaksesuaian data."
+        en: "Designed to modernize HR operations. This centralized Human Resources Information System manages employee data, attendance, and payroll. It significantly reduced manual administrative workload and minimized data discrepancies.",
+        id: "Dirancang untuk memodernisasi operasi HR. Sistem Informasi Sumber Daya Manusia terpusat ini mengelola data karyawan, kehadiran, dan penggajian. Secara signifikan mengurangi beban administrasi manual dan meminimalkan ketidaksesuaian data."
       },
       mediaGallery: [
         {
           type: "image",
           url: hrisLogin,
-          caption: {en: "Login page", id: "Halaman login"}
+          caption: { en: "Login page", id: "Halaman login" }
         },
         {
           type: "image",
@@ -72,17 +72,17 @@ export const bigProjects = {
         {
           type: "image",
           url: hrisDaftarAbsensi,
-          caption: {en: "Attendance list view", id: "Daftar absensi"}
+          caption: { en: "Attendance list view", id: "Daftar absensi" }
         },
         {
           type: "image",
           url: hrisRiwayatAbsensi,
-          caption: {en: "Attendance history", id: "Riwayat absensi"}
+          caption: { en: "Attendance history", id: "Riwayat absensi" }
         },
         {
           type: "image",
           url: hrisPengajuanCuti,
-          caption: {en: "Leave request form", id: "Form pengajuan cuti"}
+          caption: { en: "Leave request form", id: "Form pengajuan cuti" }
         },
         {
           type: "image",
@@ -95,47 +95,47 @@ export const bigProjects = {
         {
           type: "image",
           url: hrisNotifikasi,
-          caption: {en: "Push notifications", id: "Notifikasi push"}
+          caption: { en: "Push notifications", id: "Notifikasi push" }
         },
         {
           type: "image",
           url: hrisNotifPage,
-          caption: {en: "Notification center", id: "Pusat notifikasi"}
+          caption: { en: "Notification center", id: "Pusat notifikasi" }
         },
         {
           type: "image",
           url: hrisProfile,
-          caption: {en: "Employee profile page", id: "Halaman profil karyawan"}
+          caption: { en: "Employee profile page", id: "Halaman profil karyawan" }
         },
         {
           type: "image",
           url: hrisPenggajian,
-          caption: {en: "Payroll overview", id: "Ringkasan penggajian"}
+          caption: { en: "Payroll overview", id: "Ringkasan penggajian" }
         },
         {
           type: "image",
           url: hrisPenggajianDetail,
-          caption: {en: "Payroll details", id: "Detail penggajian"}
+          caption: { en: "Payroll details", id: "Detail penggajian" }
         },
         {
           type: "image",
           url: hrisRiwayatGaji,
-          caption: {en: "Salary history", id: "Riwayat gaji"}
+          caption: { en: "Salary history", id: "Riwayat gaji" }
         },
         {
           type: "image",
           url: hrisSlipGaji,
-          caption: {en: "Payslip digital view", id: "Slip gaji digital"}
+          caption: { en: "Payslip digital view", id: "Slip gaji digital" }
         },
         {
           type: "image",
           url: hrisSlipGajiPrint,
-          caption: {en: "Payslip print layout", id: "Tampilan cetak slip gaji"}
+          caption: { en: "Payslip print layout", id: "Tampilan cetak slip gaji" }
         },
         {
           type: "image",
           url: hrisRekrutmen,
-          caption: {en: "Recruitment management", id: "Manajemen rekrutmen"}
+          caption: { en: "Recruitment management", id: "Manajemen rekrutmen" }
         },
         {
           type: "image",
@@ -175,7 +175,7 @@ export const bigProjects = {
         {
           type: "image",
           url: gisLogin,
-          caption: {en: "Admin login form", id: "Form login admin"}
+          caption: { en: "Admin login form", id: "Form login admin" }
         },
         {
           type: "image",
@@ -188,12 +188,12 @@ export const bigProjects = {
         {
           type: "image",
           url: gisMasterSatuanKerja,
-          caption: {en: "Work unit management", id: "Manajemen satuan kerja"}
+          caption: { en: "Work unit management", id: "Manajemen satuan kerja" }
         },
         {
           type: "image",
           url: gisMasterJabatan,
-          caption: {en: "Position management", id: "Manajemen jabatan"}
+          caption: { en: "Position management", id: "Manajemen jabatan" }
         },
         {
           type: "image",
@@ -217,17 +217,17 @@ export const bigProjects = {
         {
           type: "image",
           url: zainzoLanding,
-          caption: {en: "Landing page", id: "Halaman utama"}
+          caption: { en: "Landing page", id: "Halaman utama" }
         },
         {
           type: "image",
           url: zainzoLogin,
-          caption: {en: "Login page", id: "Halaman login"}
+          caption: { en: "Login page", id: "Halaman login" }
         },
         {
           type: "image",
           url: zainzoSignup,
-          caption: {en: "Sign up page", id: "Halaman daftar"}
+          caption: { en: "Sign up page", id: "Halaman daftar" }
         },
         {
           type: "image",
@@ -240,12 +240,12 @@ export const bigProjects = {
         {
           type: "image",
           url: zainzoPricelist,
-          caption: {en: "Pricing & packages", id: "Harga & paket"}
+          caption: { en: "Pricing & packages", id: "Harga & paket" }
         },
         {
           type: "image",
           url: zainzoChangelog,
-          caption: {en: "Changelog & version history", id: "Riwayat perubahan"}
+          caption: { en: "Changelog & version history", id: "Riwayat perubahan" }
         }
       ],
       externalUrl: "https://zainzo.com/contact"

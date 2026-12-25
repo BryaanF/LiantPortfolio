@@ -28,19 +28,19 @@ export const achievementSection = {
       imageAlt: "Udemy Logo",
       footerLink: [
         {
-          name: {en: "Show Certificate", id: "Lihat Sertifikat"},
+          name: { en: "Show Certificate", id: "Lihat Sertifikat" },
           url: "https://www.udemy.com/certificate/UC-798ad0c7-a839-4216-830e-bead6e44d858/"
         },
         {
-          name: {en: "Show Project", id: "Lihat Proyek"},
+          name: { en: "Show Project", id: "Lihat Proyek" },
           url: "https://www.figma.com/proto/kqXK6yEMDOvLCTeUAqP5c9/Liants-Audio-Experience-Mobile-Apps?node-id=64-14&t=4d0XqofVf0WLWYNm-1&scaling=scale-down&content-scaling=fixed&page-id=64%3A10&starting-point-node-id=290%3A50&show-proto-sidebar=1"
         }
       ]
     },
     {
       title: {
-        en: "Full-Stack Laravel Development",
-        id: "Pengembangan Full-Stack Laravel"
+        en: "Full-Stack Laravel Web Development",
+        id: "Pengembangan Web Full-Stack Laravel"
       },
       subtitle: {
         en: "Advanced course on building complex transactional websites. Covered MVC architecture, database migrations, middleware security, and payment gateway integration.",
@@ -50,11 +50,11 @@ export const achievementSection = {
       imageAlt: "BuildwithAngga Logo",
       footerLink: [
         {
-          name: {en: "Show Certificate", id: "Lihat Sertifikat"},
+          name: { en: "Show Certificate", id: "Lihat Sertifikat" },
           url: "https://drive.google.com/file/d/1zbuLFEeMzO_2d0-Kc777-mKIqQRCPlXf/view?usp=sharing"
         },
         {
-          name: {en: "Show Project", id: "Lihat Proyek"},
+          name: { en: "Show Project", id: "Lihat Proyek" },
           url: "https://github.com/BryaanF/NomadsByLiant"
         }
       ]
@@ -72,11 +72,11 @@ export const achievementSection = {
       imageAlt: "Kejaksaan Tinggi Jawa Timur Logo",
       footerLink: [
         {
-          name: {en: "Show Certificate", id: "Lihat Sertifikat"},
+          name: { en: "Show Certificate", id: "Lihat Sertifikat" },
           url: "https://drive.google.com/file/d/1ZE-ye8t4ea-8fGL5btvS92pV_vhJD_Kt/view?usp=sharing"
         },
         {
-          name: {en: "Show Project", id: "Lihat Proyek"},
+          name: { en: "Show Project", id: "Lihat Proyek" },
           url: "https://github.com/BryaanF/hris-igi"
         }
       ]
@@ -104,11 +104,11 @@ export const achievementSection = {
       ],
       footerLink: [
         {
-          name: {en: "Show Certificate", id: "Lihat Sertifikat"},
+          name: { en: "Show Certificate", id: "Lihat Sertifikat" },
           url: ""
         },
         {
-          name: {en: "Show Project", id: "Lihat Proyek"},
+          name: { en: "Show Project", id: "Lihat Proyek" },
           url: "https://zainzo.com/contact"
         }
       ]

@@ -45,8 +45,8 @@ export const educationInfo = {
       },
       duration: "September 2020 - November 2024",
       desc: {
-        en: "Focused on the intersection of Software Engineering and IT Management. Actively involved in Hackathons, Laboratory Assistance, and Student Orientation Committees.",
-        id: "Fokus pada perpaduan Software Engineering dan Manajemen TI. Aktif terlibat dalam Hackathon, Asisten Laboratorium, dan Komite Orientasi Mahasiswa."
+        en: "Focused on the intersection of Software Engineering and IT Management. Actively involved in developing software, Laboratory Assistance, and Student Orientation commision.",
+        id: "Fokus pada perpaduan Software Engineering dan Manajemen TI. Aktif terlibat dalam pengembangan perangkat lunak, Asisten Laboratorium, dan Panitia Orientasi Mahasiswa."
       },
       descBullets: [
         {
