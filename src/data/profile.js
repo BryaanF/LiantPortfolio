@@ -14,8 +14,8 @@ export const greeting = {
     ]
   },
   subTitle: {
-    en: "Helping organizations and businesses build reliable web systems. I focus on delivering scalable solutions that solve actual operational problems, not just building software.",
-    id: "Membantu organisasi dan bisnis membangun sistem web yang andal. Saya fokus memberikan solusi skalabel yang menyelesaikan masalah operasional nyata, bukan sekadar membangun perangkat lunak."
+    en: "Helping organizations and businesses build reliable systems. I focus on delivering scalable solutions that solve actual operational problems, not just building software.",
+    id: "Membantu organisasi dan bisnis membangun sistem yang andal. Saya fokus memberikan solusi skalabel yang menyelesaikan masalah operasional nyata, bukan sekadar membangun perangkat lunak."
   },
   resumeLink: "/resume.pdf",
   displayGreeting: true

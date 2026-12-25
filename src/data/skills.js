@@ -9,7 +9,15 @@ import {
   faNode,
   faNpm,
   faPython,
-  faFigma
+  faFigma,
+  faLinux,
+  faGithubSquare,
+  faUbuntu,
+  faDebian,
+  faAndroid,
+  faReact,
+  faTailwindCss,
+  faBootstrap
 } from "@fortawesome/free-brands-svg-icons";
 import { faDatabase } from "@fortawesome/free-solid-svg-icons";
 
@@ -45,15 +53,23 @@ export const skillsSection = {
     { skillName: "HTML5", icon: faHtml5 },
     { skillName: "CSS3", icon: faCss3Alt },
     { skillName: "SASS", icon: faSass },
+    { skillName: "Tailwind CSS", icon: faTailwindCss },
+    { skillName: "Bootstrap", icon: faBootstrap },
     { skillName: "JavaScript (React, Node.js)", icon: faJs },
+    { skillName: "NodeJS", icon: faNode },
+    { skillName: "React", icon: faReact },
+    { skillName: "NPM", icon: faNpm },
     { skillName: "PHP", icon: faPhp },
     { skillName: "Laravel", icon: faLaravel },
     { skillName: "Java", icon: faJava },
-    { skillName: "NodeJS", icon: faNode },
-    { skillName: "NPM", icon: faNpm },
     { skillName: "SQL Database", icon: faDatabase },
     { skillName: "Python", icon: faPython },
-    { skillName: "Figma", icon: faFigma }
+    { skillName: "Linux", icon: faLinux },
+    { skillName: "Ubuntu", icon: faUbuntu },
+    { skillName: "Debian", icon: faDebian },
+    { skillName: "GitHub", icon: faGithubSquare },
+    { skillName: "Figma", icon: faFigma },
+    { skillName: "Android", icon: faAndroid }
   ],
   display: true
 };
